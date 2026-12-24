@@ -4,7 +4,7 @@ const tasks = defaultTasks();
   
 const list = document.getElementById("task-list"); 
 const form = document.getElementById("task-form"); 
-const input = document.getElementById("task-input");
+const input = document.getElementById("task-input");  
 // Affiche toutes les tâches dans la page 
 function render() { 
   list.innerHTML = ""; 
@@ -49,4 +49,4 @@ form.addEventListener("submit", function (event) {
   render(); 
 }); 
   
-render(); 
+render();
